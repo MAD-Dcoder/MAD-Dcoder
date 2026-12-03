@@ -63,7 +63,7 @@
 
   <g class="line l5">
     <text class="mono" x="24" y="250"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">echo $MISSION</tspan></text>
-    <text class="mono out" x="24" y="272">"Build reliable software from requirement &amp; LLM to cloud production."</text>
+    <text class="mono out" x="24" y="272">"Building, shaping &amp; shipping AI agents and automated cloud workflows."</text>
   </g>
 
   <g class="line l6">

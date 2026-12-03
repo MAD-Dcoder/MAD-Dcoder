@@ -44,7 +44,7 @@
   <!-- Terminal Content -->
   <g class="line l1">
     <text class="mono" x="24" y="68"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">whoami</tspan></text>
-    <text class="mono out" x="24" y="90">Matheus Aurélio · Betim, MG (Brazil) · Software Developer &amp; Data Analyst</text>
+    <text class="mono out" x="24" y="90">Matheus Aurélio · MG, Brazil · Software Developer &amp; AI Builder</text>
   </g>
 
   <g class="line l2">
@@ -58,12 +58,12 @@
 
   <g class="line l4">
     <text class="mono" x="24" y="196"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">cat education.txt</tspan></text>
-    <text class="mono out" x="24" y="218">ADS @ PUC Minas (2027) · Electrical Automation @ CPET · DevFest BH Staff</text>
+    <text class="mono out" x="24" y="218">ADS @ PUC Minas (2027) · Focus: AI Agents, RAG, MCP &amp; Cloud CI/CD</text>
   </g>
 
   <g class="line l5">
     <text class="mono" x="24" y="250"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">echo $MISSION</tspan></text>
-    <text class="mono out" x="24" y="272">"Build reliable software from requirement &amp; UML to cloud production."</text>
+    <text class="mono out" x="24" y="272">"Build reliable software from requirement &amp; LLM to cloud production."</text>
   </g>
 
   <g class="line l6">

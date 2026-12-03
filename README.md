@@ -6,7 +6,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=34D399&height=120&section=header" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=24&duration=4000&pause=800&color=34D399&width=640&lines=Hi%2C+i'm+Matheus+Aur%C3%A9lio!;Data+%26+Chain+of+Custody+Analyst+%40+Amazon;Full-Stack+Developer+%7C+C%23+.NET+%26+React;Computer+Vision+%7C+Python+%26+YOLOv8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=24&duration=4000&pause=800&color=34D399&width=640&lines=Hi%2C+i'm+Matheus+Aur%C3%A9lio!;Data+%26+Chain+of+Custody+Analyst+%40+Amazon;Full-Stack+Developer+%7C+C%23+.NET+%26+React;AI+Engineering+%7C+Gemini%2C+Agents+%26+CI%2FCD;Computer+Vision+%7C+Python+%26+YOLOv8" alt="Typing SVG" />
 </a>
 
 <div>
@@ -14,14 +14,18 @@
 </div>
 
 ### Main skills
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,py,nodejs,react,js,vite,html,css,bootstrap,postgres,mysql,supabase,docker,git,github,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,py,nodejs,react,js,vite,html,css,bootstrap,postgres,mysql,supabase,docker,githubactions,vercel,git,github,vscode)](https://skillicons.dev)
+
+- **AI & Quality Engineering:** Google Gemini API · Agent Harness & OWASP LLM Guardrails · xUnit & Automated Evals · Render
 
 ### Studying
 [![Learning](https://skillicons.dev/icons?i=aws,ts,linux)](https://skillicons.dev)
 
+- **AI Engineering Focus:** RAG (`pgvector`) · Model Context Protocol (MCP) · Multi-Agent Systems & Observability
+
 ### Projects
 <p>
-  <img src="./assets/icon-firmo.svg" width="20" align="absmiddle" alt="" /> <strong><a href="https://github.com/MAD-Dcoder/Financas.API">Firmo (Financas.API)</a></strong> — Personal finance full-stack app (C# .NET, EF Core, PostgreSQL/Supabase, React) in production.
+  <img src="./assets/icon-firmo.svg" width="20" align="absmiddle" alt="" /> <strong><a href="https://github.com/MAD-Dcoder/Financas.API">Firmo (Financas.API)</a></strong> — Personal finance full-stack app &amp; <strong>Milo AI Agent</strong> (C#/.NET 10, EF Core, PostgreSQL/Supabase, React 19, Gemini AI + OWASP Guardrails, xUnit &amp; GitHub Actions CI) in production.
   <a href="https://financas-api-three.vercel.app"><img src="./assets/pill-live.svg" align="absmiddle" alt="[live app]" /></a>
   <a href="https://github.com/MAD-Dcoder/Financas.API"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repo-dark.svg" /><img src="./assets/pill-repo-light.svg" align="absmiddle" alt="[repo]" /></picture></a>
 </p>

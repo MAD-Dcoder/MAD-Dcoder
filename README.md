@@ -10,7 +10,7 @@
 </a>
 
 <div>
-  <img src="./assets/about_matheus.svg" alt="About Matheus Terminal" />
+  <img src="./assets/about_matheus.svg?v=2" alt="About Matheus Terminal" />
 </div>
 
 ### Main skills
@@ -71,7 +71,7 @@
 <p>
   <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-aws-knowledge.svg" align="absmiddle" alt="AWS Knowledge: AI Driven Dev Lifecycle" /></a>
   <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-aws-day.svg" align="absmiddle" alt="AWS Student Community Day" /></a>
-  <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-efset.svg" align="absmiddle" alt="EF SET English C1" /></a>
+  <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-efset.svg?v=2" align="absmiddle" alt="EF SET English C1" /></a>
   <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-hacking.svg" align="absmiddle" alt="Ethical Hacking" /></a>
 </p>
 

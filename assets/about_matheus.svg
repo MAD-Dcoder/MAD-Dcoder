@@ -57,7 +57,7 @@
 
   <g class="line l4">
     <text class="mono" x="24" y="196"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">cat education.txt</tspan></text>
-    <text class="mono out" x="24" y="218">ADS @ PUC Minas (2027) · Electrical Tech @ CPET · AWS AI Certified · EN B2–C1</text>
+    <text class="mono out" x="24" y="218">ADS @ PUC Minas (2027) · Electrical Tech @ CPET · AWS AI Certified · EN C1</text>
   </g>
 
   <g class="line l5">

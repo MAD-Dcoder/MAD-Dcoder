@@ -65,13 +65,13 @@
 - **MPK – Equipamentos Industriais e Ferroviários** *(11/2024 – 10/2026)* — **Electrical Technician / Assembler** *(03/2025 – 10/2026)* · **Railway Traffic Operator** *(11/2024 – 03/2025)*. PLC logic in railway automation, software/field debugging, industrial networks, and real-time telemetry monitoring.
 - **Magazine Luiza S/A** *(07/2019 – 12/2021)* — **Inventory &amp; Logistics**. Inventory control and TOTVS ERP operation in logistics workflows.
 - **Education:** **PUC Minas** — *Systems Analysis &amp; Development (ADS, 4th semester · Expected 2027)* · **CPET** — *Technical Degree in Electrotechnics (Completed · 2026)* · **UFV** — *B.Sc. in Chemistry (up to 6th semester, on hold · Former Junior Researcher)*
-- **Languages:** **English:** Advanced (B2–C1, technical &amp; daily corporate routine) · **Spanish:** Beginner (in continuous practice).
+- **Languages:** **English:** Advanced (C1 — EF SET, technical &amp; daily corporate routine) · **Spanish:** Beginner (in continuous practice).
 
 ### Certifications & Community
 <p>
   <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-aws-knowledge.svg" align="absmiddle" alt="AWS Knowledge: AI Driven Dev Lifecycle" /></a>
   <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-aws-day.svg" align="absmiddle" alt="AWS Student Community Day" /></a>
-  <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-efset.svg" align="absmiddle" alt="EF SET English B2" /></a>
+  <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-efset.svg" align="absmiddle" alt="EF SET English C1" /></a>
   <a href="https://www.linkedin.com/in/matheus-aur%C3%A9lio-6b3bab170"><img src="./assets/cert-hacking.svg" align="absmiddle" alt="Ethical Hacking" /></a>
 </p>
 

@@ -14,16 +14,16 @@
 </div>
 
 ### Main skills
-[![My Skills](https://skillicons.dev/icons?i=py,ts,cs,js,dotnet,react,nodejs,tailwind,vite,html,css,aws,postgres,sqlite,mysql,supabase,docker,githubactions,vercel,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,ts,cs,js,dotnet,react,nodejs,tailwind,vite,html,css,postgres,sqlite,mysql,supabase,docker,githubactions,vercel,git,github)](https://skillicons.dev)
 
 - **AI, Agents & Automation:** Multi-Agent Orchestration (Agents & Subagents) · Model Context Protocol (MCP) · RAG & Embeddings · Fine-tuning · Prompt & Context Engineering · Tool Calling · Agentic Harness & OWASP LLM Guardrails · AWS Bedrock · Amazon Quick + Kiro · Google Gemini · Groq (Whisper + Llama) · ElevenLabs TTS · Computer Vision (YOLOv8, OpenVINO, ByteTrack, OSNet) · OCR (Tesseract, BarcodeDetector)
 - **Languages, Web & Mobile:** Python · TypeScript · C# (.NET 8.0 / .NET 10, EF Core) · JavaScript · SQL · HTML5 · CSS3 · React Native (Expo / EAS APK & OTA) · React.js · Node.js · NativeWind / Tailwind CSS · MapLibre GL · Streamlit · iOS PWA (Safari/WebKit)
 - **Data, Cloud & Engineering:** Amazon Quick + Kiro · PostgreSQL / PostGIS (`GIST`, `ST_DWithin`) · Supabase · SQLite · MySQL · Docker · Render · Vercel · GitHub Actions CI/CD · RESTful APIs · JWT · Automated Tests (`xUnit` & AI Evals) · Information Security & Privacy-by-Design (LGPD) · Industrial Networks & PLCs
 
 ### Exploring & Deepening
-[![Exploring](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
+[![Exploring](https://skillicons.dev/icons?i=aws,linux)](https://skillicons.dev)
 
-- **Next in Focus:** Hybrid Vector Search (`pgvector`) · Milestone XProtect VMS Plugins (LGPD-compliant) · Valhalla Truck Routing
+- **Next in Focus:** AWS Cloud &amp; Bedrock · Hybrid Vector Search (`pgvector`) · Milestone XProtect VMS Plugins (LGPD-compliant) · Valhalla Truck Routing
 
 ### Projects
 <p>

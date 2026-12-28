@@ -43,7 +43,7 @@
   <!-- Terminal Content -->
   <g class="line l1">
     <text class="mono" x="24" y="68"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">whoami</tspan></text>
-    <text class="mono out" x="24" y="90">Matheus Aurélio · Betim, MG · AI &amp; Full-Stack / Mobile Builder</text>
+    <text class="mono out" x="24" y="90">Matheus Aurélio · MG · AI &amp; Full-Stack / Mobile Builder</text>
   </g>
 
   <g class="line l2">

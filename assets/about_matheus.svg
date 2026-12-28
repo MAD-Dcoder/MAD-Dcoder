@@ -17,7 +17,6 @@
       .l4 { animation-delay: 2.3s; }
       .l5 { animation-delay: 3.0s; }
       .l6 { animation-delay: 3.7s; }
-      .l7 { animation-delay: 4.4s; }
       .cursor { fill: #34d399; animation: blink 1s step-end infinite; }
       @keyframes fadeIn {
         from { opacity: 0; transform: translateY(3px); }
@@ -44,26 +43,26 @@
   <!-- Terminal Content -->
   <g class="line l1">
     <text class="mono" x="24" y="68"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">whoami</tspan></text>
-    <text class="mono out" x="24" y="90">Matheus Aurélio · MG, Brazil · Software Developer &amp; AI Builder</text>
+    <text class="mono out" x="24" y="90">Matheus Aurélio · Betim, MG · AI &amp; Full-Stack / Mobile Builder</text>
   </g>
 
   <g class="line l2">
     <text class="mono" x="24" y="122"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">cat current_role.txt</tspan></text>
-    <text class="mono out" x="24" y="144">Data &amp; Chain of Custody Analyst @ <tspan class="hi">Amazon</tspan> (Logistics &amp; Loss Prevention)</text>
+    <text class="mono out" x="24" y="144">Security &amp; Loss Prevention @ <tspan class="hi">Amazon</tspan> (Investigations, Automation &amp; Internal AI)</text>
   </g>
 
   <g class="line l3">
-    <text class="mono muted" x="24" y="164">↳ End-to-end dock investigations, dashboards &amp; internal analysis tools (EN/PT)</text>
+    <text class="mono muted" x="24" y="164">↳ Multi-site PT/EN AI systems in Amazon Quick + Kiro (NED Station, Lidera, MetalGuard)</text>
   </g>
 
   <g class="line l4">
     <text class="mono" x="24" y="196"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">cat education.txt</tspan></text>
-    <text class="mono out" x="24" y="218">ADS @ PUC Minas (2027) · Focus: AI Agents, RAG, MCP &amp; Cloud CI/CD</text>
+    <text class="mono out" x="24" y="218">ADS @ PUC Minas (2027) · Electrical Tech @ CPET · AWS AI Certified · EN B2–C1</text>
   </g>
 
   <g class="line l5">
     <text class="mono" x="24" y="250"><tspan class="prompt">➜ ~</tspan> <tspan class="cmd">echo $MISSION</tspan></text>
-    <text class="mono out" x="24" y="272">"Building, shaping &amp; shipping AI agents and automated cloud workflows."</text>
+    <text class="mono out" x="24" y="272">"Shipping multi-agent AI, MCP/RAG, Computer Vision &amp; offline-first mobile apps."</text>
   </g>
 
   <g class="line l6">
